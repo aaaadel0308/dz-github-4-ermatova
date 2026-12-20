@@ -5,3 +5,6 @@
 - меню напитков;
 - контакты и часы работы.
 [Открыть GitHub](https://github.com/aaaadel0308/dz-github-4-ermatova.git)
+
+## Снимок проекта
+![Главная страница репозитория](screenshots/home.png)
